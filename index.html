@@ -7,7 +7,7 @@
   <title>Echem Lilian — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;700&family=Great+Vibes&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --sage:   #D6D9CE;
@@ -17,6 +17,8 @@
       --orchid: #E88EED;
       --dark:   #2a1f2d;
       --white:  #fefcff;
+      --berry:  #c2335a;
+      --holly:  #3f6b4f;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -48,7 +50,7 @@
     .hero-cta:active { transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,142,237,.35); }
     .hero-cta svg { transition:transform .2s; }
 
-    .hero-photo { position:absolute;inset:0;background-image:url('lilian_2.jpeg');background-size:cover;background-position:center; }
+    .hero-photo { position:absolute;inset:0;background-image:url('lilian_hero.jpeg');background-size:cover;background-position:center; }
     .hero-photo-overlay { position:absolute;inset:0;background:linear-gradient(to top,var(--blush1) 0%,transparent 18%),linear-gradient(to bottom,rgba(42,31,45,.3) 0%,transparent 50%); }
 
     .chip { position:absolute;background:var(--white);border-radius:100px;padding:.4rem .9rem;font-size:.72rem;font-weight:500;box-shadow:0 8px 24px rgba(0,0,0,.08);z-index:10;animation:float 4s ease-in-out infinite; }
@@ -65,21 +67,15 @@
 
     /* ========== ABOUT ========== */
     .about { display:grid;grid-template-columns:1fr; }
-    .about-left { background:var(--sage);padding:3rem 1.25rem;display:flex;flex-direction:column;justify-content:center; }
+    .about-left { background:var(--sage);padding:3rem 1.25rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center; }
     .section-label { font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--orchid);margin-bottom:1.2rem; }
     .about-heading { font-family:'Playfair Display',serif;font-size:clamp(1.8rem,8vw,3.5rem);font-weight:700;line-height:1.15;letter-spacing:-.02em; }
     .about-heading em { font-style:italic;color:#7a4a7d; }
     .about-body { margin-top:1.2rem;font-size:.92rem;font-weight:300;line-height:1.75;color:#3a3a3a; }
-    .stats { display:flex;gap:1.5rem;margin-top:2rem;flex-wrap:wrap; }
+    .stats { display:flex;justify-content:center;gap:1.5rem;margin-top:2rem;flex-wrap:wrap; }
     .stat-num { font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:900;color:var(--orchid);line-height:1; }
     .stat-label { font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;margin-top:.3rem;color:#666; }
 
-    .about-right { position:relative;overflow:hidden;min-height:55vh; }
-    .about-photo { position:absolute;inset:0;background-image:url('lilian_1.jpeg');background-size:cover;background-position:center; }
-    .about-photo-overlay { position:absolute;inset:0;background:linear-gradient(to top,rgba(244,195,194,.75) 0%,transparent 50%); }
-    .about-photo-card { position:absolute;bottom:1.25rem;left:1.25rem;right:1.25rem;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-radius:16px;padding:1.2rem 1.4rem; }
-    .about-photo-card h3 { font-family:'Playfair Display',serif;font-size:1.3rem;font-style:italic; }
-    .about-photo-card p { font-size:.78rem;color:#777;margin-top:.3rem;line-height:1.6; }
 
     /* ========== SKILLS ========== */
     .skills-section { padding:3rem 1.25rem;background:var(--blush1); }
@@ -147,8 +143,6 @@
       .hero-right { min-height:55vh; }
       .hero-tagline { max-width:420px; }
       .about-left { padding:4rem 2.5rem; }
-      .about-right { min-height:50vh; }
-      .about-photo-card { bottom:2rem;left:2rem;right:2rem; }
       .skills-section { padding:4rem 2.5rem; }
       .skills-grid { grid-template-columns:1fr 1fr; }
       .work { padding:4rem 2.5rem; }
@@ -182,9 +176,8 @@
       .hero-cta:hover { transform:translateY(-3px);box-shadow:0 12px 30px rgba(232,142,237,.4); }
       .hero-cta:hover svg { transform:translateX(4px); }
 
-      .about { grid-template-columns:1fr 1fr;min-height:70vh; }
       .about-left { padding:6rem 4rem; }
-      .about-body { font-size:1rem;max-width:420px; }
+      .about-body { font-size:1rem;max-width:620px; }
       .stats { flex-wrap:nowrap; }
       .stat-num { font-size:2.8rem; }
 
@@ -209,6 +202,50 @@
       .hero-photo:hover { transform:scale(1.03); }
       .hero-photo { transition:transform .4s ease; }
     }
+
+    /* ========== CHRISTMAS (seasonal: delete this block and the .xmas markup after the holidays) ========== */
+    .nav-logo { position:relative; }
+    .logo-hat { position:absolute;top:-9px;left:-11px;width:24px;rotate:-24deg; }
+    .lights { position:absolute;top:100%;left:0;right:0;height:22px;pointer-events:none;background:linear-gradient(var(--holly),var(--holly)) top/100% 2px no-repeat; }
+    .lights::before,.lights::after { content:'';position:absolute;inset:0;background-repeat:repeat-x;background-size:96px 22px;animation:twinkle 1.6s ease-in-out infinite alternate; }
+    .lights::before { background-image:radial-gradient(ellipse 5px 8px at 16px 10px,var(--orchid) 95%,transparent),radial-gradient(ellipse 5px 8px at 64px 10px,var(--berry) 95%,transparent); }
+    .lights::after { background-image:radial-gradient(ellipse 5px 8px at 40px 10px,#e9b44c 95%,transparent),radial-gradient(ellipse 5px 8px at 88px 10px,var(--pink) 95%,transparent);animation-delay:-1.6s; }
+    .hero-left { padding-top:6.5rem; }
+    .mistletoe { position:absolute;top:0;left:8%;width:80px;z-index:5;pointer-events:none;transform-origin:50% 0;animation:sway 4s ease-in-out infinite alternate; }
+    .snow { position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:90; }
+    .snow i { position:absolute;top:-12px;border-radius:50%;background:#fff;box-shadow:0 0 4px 1px rgba(160,120,190,.55);animation:snow linear infinite; }
+    .santa { position:fixed;top:12vh;left:0;width:130px;z-index:90;pointer-events:none;animation:fly 20s linear infinite both; }
+    .santa svg { width:100%;animation:float 3s ease-in-out infinite; }
+    @media(min-width:900px){ .santa { width:250px; } .mistletoe { top:4.5rem; } }
+    .music { position:fixed;right:1rem;bottom:1rem;z-index:95;background:var(--berry);color:var(--white);border:none;border-radius:100px;padding:.7rem 1.1rem;font:500 .8rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.18); }
+    .welcome { width:100%;height:100%;max-width:none;max-height:none;border:none;padding:1.5rem;overflow:hidden auto;background:linear-gradient(#2a0f2e,#5a1a42);color:#fff6ec;text-align:center;cursor:auto;transition:opacity .6s,transform .6s; }
+    .welcome[open] { display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem; }
+    .welcome.leaving { opacity:0;transform:scale(1.08); }
+    .welcome::before { content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 110%,#e88eed 0%,#8e1f47 42%,transparent 75%);animation:glow 2s ease both; }
+    .welcome > * { position:relative; }
+    .welcome .snow { position:absolute;z-index:0; }
+    .welcome .lights { position:absolute;top:0;background:none; }
+    .welcome .bauble { position:absolute;top:0;left:var(--x);width:1px;height:var(--len);background:rgba(242,198,109,.6);transform-origin:top;animation:drop 1.2s var(--wait) cubic-bezier(.3,1.4,.5,1) both,sway 3.5s var(--wait) ease-in-out infinite alternate; }
+    .bauble::after { content:'';position:absolute;top:100%;left:50%;translate:-50%;width:min(var(--d),13vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 33% 33%,#fff6ec 0 8%,var(--c) 14%); }
+    .welcome h2 { font-weight:400;line-height:1.05;font-size:clamp(5rem,23vw,10.5rem); }
+    .welcome h2 span { display:block;animation:fadeUp 1s .5s both; }
+    .welcome h2 .merry { font-family:'Great Vibes',cursive;color:#f2c66d;font-size:.95em; }
+    .welcome h2 .xmas-word { font-family:'Mountains of Christmas',serif;font-weight:700;font-size:min(1em,19vw);animation-delay:.9s; }
+    .welcome svg { width:64px;flex-shrink:0;animation:fadeUp 1s .2s both; }
+    .welcome p { animation:fadeUp 1s 1.3s both; }
+    .welcome button { cursor:pointer;border:none;border-radius:100px;padding:1.15rem 2.6rem;font:700 1rem 'DM Sans',sans-serif;color:#2a0f2e;background:linear-gradient(100deg,#f9dc9a,#f2c66d 50%,#e9a94e);animation:fadeUp 1s 1.7s both,pulse 2s 2.7s ease-in-out infinite; }
+    .welcome button:focus-visible { outline:2px solid #fff6ec;outline-offset:4px; }
+    @keyframes glow { from{opacity:0;transform:translateY(40%)} }
+    @keyframes drop { from{transform:translateY(-120%)} }
+    @keyframes pulse { 0%,100%{box-shadow:0 0 20px rgba(242,198,109,.35)} 50%{box-shadow:0 0 56px rgba(242,198,109,.8)} }
+    @media(prefers-reduced-motion:reduce){ .welcome,.welcome::before,.welcome * { animation:none !important;transition:none; } }
+    /* hold the entrance animations until the welcome screen closes */
+    body:has(.welcome[open]) :is(.hero-eyebrow,.hero-name,.hero-tagline,.hero-cta,.santa) { animation-play-state:paused; }
+    @keyframes twinkle { from{opacity:1} to{opacity:.3} }
+    @keyframes sway { from{rotate:-6deg} to{rotate:6deg} }
+    @keyframes snow { to{transform:translate(40px,105vh)} }
+    @keyframes fly { from{transform:translateX(-100%)} 75%,to{transform:translateX(100vw)} }
+    @media(prefers-reduced-motion:reduce){ .snow,.santa { display:none; } .lights::before,.lights::after,.mistletoe { animation:none; } }
   </style>
 </head>
 <body>
@@ -216,7 +253,7 @@
   <div class="cursor-ring" id="cursorRing"></div>
 
   <nav>
-    <div class="nav-logo">Echem Lilian.</div>
+    <div class="nav-logo"><svg class="logo-hat" viewBox="0 0 30 24" aria-hidden="true"><path d="M4 19C6 6 17 0 27 9L22 10L24 19Z" fill="#c2335a"/><rect x="2" y="17" width="24" height="6" rx="3" fill="#fff" stroke="#e5c9d2"/><circle cx="26" cy="10" r="3.5" fill="#fff" stroke="#e5c9d2"/></svg>Echem Lilian.</div>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#work">Work</a></li>
@@ -225,6 +262,7 @@
     <button class="hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
+    <div class="lights" aria-hidden="true"></div>
   </nav>
 
   <div class="nav-overlay">
@@ -238,7 +276,7 @@
 
   <section class="hero">
     <div class="hero-left">
-      <p class="hero-eyebrow">✦ Medical Lab Scientist &amp; AI Data Trainer</p>
+      <p class="hero-eyebrow">✦ Merry Christmas ✦<br>Medical Lab Scientist &amp; AI Data Trainer</p>
       <h1 class="hero-name">Echem<br><em>Lilian</em><br>— Precision.</h1>
       <p class="hero-tagline">Blending clinical laboratory science with AI training — delivering accuracy, insight, and impact across healthcare and technology.</p>
       <a href="#work" class="hero-cta">
@@ -249,6 +287,12 @@
     <div class="hero-right">
       <div class="hero-photo"></div>
       <div class="hero-photo-overlay"></div>
+      <svg class="mistletoe" viewBox="0 0 80 110" aria-hidden="true">
+        <path d="M40 0V58" stroke="#3f6b4f" stroke-width="2"/>
+        <g fill="#4f8060"><ellipse cx="22" cy="66" rx="20" ry="8" transform="rotate(-25 22 66)"/><ellipse cx="58" cy="66" rx="20" ry="8" transform="rotate(25 58 66)"/><ellipse cx="30" cy="84" rx="20" ry="8" transform="rotate(-65 30 84)"/><ellipse cx="50" cy="84" rx="20" ry="8" transform="rotate(65 50 84)"/></g>
+        <g fill="#fefcff"><circle cx="34" cy="64" r="6"/><circle cx="46" cy="65" r="6"/><circle cx="40" cy="74" r="6"/></g>
+        <path d="M40 50C24 34 18 58 40 54C62 58 56 34 40 50ZM40 52L30 64M40 52L50 64" fill="#c2335a" stroke="#c2335a" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
       <div class="chip chip-1"><span class="chip-dot"></span>Clinical</div>
       <div class="chip chip-2"><span class="chip-dot"></span>Analytical</div>
       <div class="chip chip-3"><span class="chip-dot"></span>Precise</div>
@@ -257,12 +301,14 @@
 
   <div class="marquee-wrap">
     <div class="marquee-track">
+      <span class="marquee-item">🎄 Merry Christmas</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">Clinical Diagnostics</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">AI Data Training</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">Laboratory Science</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">Quality Control</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">Medical Research</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">Data Annotation</span><span class="marquee-item marquee-sep">◆</span>
+      <span class="marquee-item">🎄 Merry Christmas</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">Clinical Diagnostics</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">AI Data Training</span><span class="marquee-item marquee-sep">◆</span>
       <span class="marquee-item">Laboratory Science</span><span class="marquee-item marquee-sep">◆</span>
@@ -281,14 +327,6 @@
         <div><div class="stat-num">ESUTH</div><div class="stat-label">Clinical Exp.</div></div>
         <div><div class="stat-num">Outlier</div><div class="stat-label">AI Training</div></div>
         <div><div class="stat-num">MLS</div><div class="stat-label">Licensed</div></div>
-      </div>
-    </div>
-    <div class="about-right reveal">
-      <div class="about-photo"></div>
-      <div class="about-photo-overlay"></div>
-      <div class="about-photo-card">
-        <h3>Echem Lilian</h3>
-        <p>Medical Lab Scientist &amp; AI Data Trainer. From the lab bench to the algorithm — precision in every detail.</p>
       </div>
     </div>
   </section>
@@ -351,10 +389,73 @@
 
   <footer>
     <div class="footer-logo">Echem Lilian.</div>
-    <span>© 2026 — All rights reserved</span>
+    <span>🎄 Merry Christmas &amp; a happy new year · © 2026 — All rights reserved</span>
   </footer>
 
+  <div class="xmas snow" id="snow" aria-hidden="true"></div>
+  <div class="xmas santa" aria-hidden="true">
+    <svg viewBox="0 0 260 160">
+      <path d="M46 58c-20-4-28 14-22 30l44 6z" fill="#3f6b4f"/><path d="M42 56l8-12 8 14" fill="none" stroke="#e9b44c" stroke-width="5"/>
+      <g fill="#2a1f2d"><circle cx="106" cy="46" r="17"/><circle cx="101" cy="62" r="13"/><circle cx="140" cy="50" r="12"/><circle cx="96" cy="74" r="9"/></g>
+      <path d="M102 112l12-42q11-9 22 0l18 42z" fill="#c2335a"/>
+      <circle cx="124" cy="52" r="17" fill="#8a5038"/>
+      <path d="M117 51q3-3 6 0M130 51q3-3 6 0M122 60q6 5 12 0" fill="none" stroke="#2a1f2d" stroke-width="2" stroke-linecap="round"/>
+      <path d="M106 40C112 12 132 12 144 38C130 30 118 32 106 40Z" fill="#c2335a"/><path d="M110 24Q92 20 88 40" fill="none" stroke="#c2335a" stroke-width="9" stroke-linecap="round"/>
+      <path d="M105 40q19-13 39-2" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="87" cy="43" r="7" fill="#fff"/>
+      <path d="M112 72q12 8 24 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      <path d="M134 80q22 10 36-8" fill="none" stroke="#c2335a" stroke-width="10" stroke-linecap="round"/><circle cx="172" cy="70" r="6" fill="#8a5038"/>
+      <path d="M26 84Q70 100 130 100Q186 100 198 68Q226 66 214 90Q196 132 150 132H76Q34 130 26 84Z" fill="#e88eed"/>
+      <path d="M26 84Q70 100 130 100Q186 100 198 68" fill="none" stroke="#e9b44c" stroke-width="5"/>
+      <path d="M84 132v14M160 132v14M40 146H206q28-2 24-24" fill="none" stroke="#2a1f2d" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <button class="xmas music" id="music" type="button">🔔 Play music</button>
+  <dialog class="xmas welcome" id="welcome" aria-labelledby="welcomeTitle">
+    <div class="snow" aria-hidden="true"></div>
+    <div class="lights" aria-hidden="true"></div>
+    <i class="bauble" aria-hidden="true" style="--x:12%;--len:254px;--d:92px;--c:#f2c66d;--wait:.3s"></i>
+    <i class="bauble" aria-hidden="true" style="--x:19%;--len:180px;--d:60px;--c:#e88eed;--wait:.6s"></i>
+    <i class="bauble" aria-hidden="true" style="--x:81%;--len:204px;--d:72px;--c:#e88eed;--wait:.5s"></i>
+    <i class="bauble" aria-hidden="true" style="--x:88%;--len:298px;--d:104px;--c:#f2c66d;--wait:.2s"></i>
+    <svg viewBox="0 0 64 80" aria-hidden="true"><path d="M32 12L48 36H41L55 56H42L60 74H4L22 56H9L23 36H16Z" fill="#f2c66d"/><path d="M32 0L35 8L43 9L37 14L39 22L32 17L25 22L27 14L21 9L29 8Z" fill="#fff6ec"/></svg>
+    <h2 id="welcomeTitle"><span class="merry">Merry</span><span class="xmas-word">Christmas</span></h2>
+    <p>Lilian's portfolio, wrapped up for the season.</p>
+    <button id="enter" type="button" autofocus>Unwrap the site →</button>
+  </dialog>
+  <audio id="jazz" src="christmas-jazz.mp3" loop preload="auto"></audio>
+
   <script>
+    // Browsers block sound until the visitor interacts, so try now and retry on the first tap or key.
+    var jazz=document.getElementById('jazz'),music=document.getElementById('music');
+    jazz.volume=.25;
+    function startJazz(e){
+      if(e&&music.contains(e.target))return;
+      jazz.play().then(stopWaiting,function(){});
+    }
+    function stopWaiting(){document.removeEventListener('click',startJazz);document.removeEventListener('keydown',startJazz);}
+    document.addEventListener('click',startJazz);
+    document.addEventListener('keydown',startJazz);
+    jazz.addEventListener('play',function(){music.textContent='🔕 Pause music';});
+    jazz.addEventListener('pause',function(){music.textContent='🔔 Play music';});
+    music.addEventListener('click',function(){stopWaiting();if(jazz.paused)jazz.play();else jazz.pause();});
+    startJazz();
+    var welcome=document.getElementById('welcome');
+    welcome.showModal();
+    document.getElementById('enter').addEventListener('click',function(){
+      stopWaiting();jazz.play();
+      welcome.classList.add('leaving');
+      setTimeout(function(){welcome.close();},600);
+    });
+
+    document.querySelectorAll('.snow').forEach(function(snow){
+      for(var i=0;i<45;i++){
+        var f=document.createElement('i'),d=4+Math.random()*6,t=8+Math.random()*10;
+        f.style.cssText='left:'+Math.random()*100+'%;width:'+d+'px;height:'+d+'px;animation-duration:'+t+'s;animation-delay:-'+Math.random()*t+'s';
+        snow.appendChild(f);
+      }
+    });
+
     var cursor = document.getElementById('cursor');
     var ring = document.getElementById('cursorRing');
     if (cursor && ring && window.matchMedia('(min-width: 900px)').matches) {
@@ -390,7 +491,9 @@
         if(e.isIntersecting){e.target.style.transitionDelay=(i*.12)+'s';e.target.classList.add('visible');io.unobserve(e.target);}
       });
     },{threshold:.15});
-    reveals.forEach(function(el){io.observe(el);});
+    function startReveals(){reveals.forEach(function(el){io.observe(el);});}
+    var gate=document.getElementById('welcome');
+    if(gate.open)gate.addEventListener('close',startReveals,{once:true});else startReveals();
   </script>
 </body>
 </html>
